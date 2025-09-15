@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: Jedi Academia API
+
+api:
+  titulo: API de Gestión Academia Jedi
+  version: 1.0.0
